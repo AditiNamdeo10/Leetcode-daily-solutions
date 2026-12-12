@@ -18,15 +18,15 @@ class Solution {
 // Input: nums = [-5,7,0]
 // Output: 3500000
 // Explanation:
-// Replacing 0 with -105 gives the array [-5, 7, -105], which has a product (-5) * 7 * (-105) = 3500000. The maximum product is 3500000.
+// Replacing 0 with -10**5 gives the array [-5, 7, -10**5], which has a product (-5) * 7 * (-10**5) = 3500000. The maximum product is 3500000.
 
 // Example 2:
 // Input: nums = [-4,-2,-1,-3]
 // Output: 1200000
 // Explanation:
 // Two ways to achieve the maximum product include:
-// [-4, -2, -3] → replace -2 with 105 → product = (-4) * 105 * (-3) = 1200000.
-// [-4, -1, -3] → replace -1 with 105 → product = (-4) * 105 * (-3) = 1200000.
+// [-4, -2, -3] → replace -2 with 105 → product = (-4) * 10**5 * (-3) = 1200000.
+// [-4, -1, -3] → replace -1 with 105 → product = (-4) * 10**5 * (-3) = 1200000.
 // The maximum product is 1200000.
 
 // Example 3:
